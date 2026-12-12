@@ -1,147 +1,100 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Seed — 개인정보처리방침 / Privacy Policy</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Seed의 기기 저장, 선택형 통계, 광고와 진단, 정보 관리 방법을 안내합니다. How Seed handles your data and your choices.">
+<title>Seed · 개인정보처리방침 / Privacy Policy</title>
 <style>
-  :root { color-scheme: light dark; }
-  body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
-    max-width: 720px; margin: 0 auto; padding: 48px 24px; line-height: 1.7; color: #1c1c1e; }
-  @media (prefers-color-scheme: dark) { body { background: #000; color: #f2f2f7; } a { color: #0a84ff; } }
-  h1 { font-size: 1.8rem; }
-  h2 { font-size: 1.15rem; margin-top: 32px; }
-  h3 { font-size: 1rem; margin-top: 20px; }
-  a { color: #0071e3; }
-  .back { display: inline-block; margin-bottom: 24px; font-size: 0.9rem; }
-  .meta { color: #8e8e93; font-size: 0.9rem; }
-  table { border-collapse: collapse; margin: 12px 0; }
-  th, td { border: 1px solid #d1d1d6; padding: 8px 12px; text-align: left; font-size: 0.95rem; }
-  @media (prefers-color-scheme: dark) { th, td { border-color: #3a3a3c; } }
-  footer { margin-top: 64px; font-size: 0.85rem; color: #8e8e93; }
+:root{color-scheme:light dark;--paper:#faf9f3;--ink:#1b3028;--muted:#54635a;--accent:#236346;--line:#d2dcd1;--panel:#ecf3e9}
+@media screen and (prefers-color-scheme:dark){:root{--paper:#141e19;--ink:#f0f3ea;--muted:#bdcbbf;--accent:#a5e1b8;--line:#384f40;--panel:#213429}}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);max-width:47rem;margin:auto;padding:1.5rem clamp(1.1rem,5vw,3rem) 3rem;font:1rem/1.78 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+nav,footer{display:flex;justify-content:space-between;align-items:center;gap:.8rem;flex-wrap:wrap;padding:1rem 0;color:var(--muted)}
+nav{border-bottom:1px solid var(--line)}
+a{color:var(--accent);text-underline-offset:.22em}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:.25rem}
+.brand{font:700 1.55rem Georgia,serif;color:var(--accent);text-decoration:none}
+article{padding-block:1.5rem 2.5rem;border-bottom:1px solid var(--line);scroll-margin:1rem}
+h1,h2,h3{line-height:1.4;letter-spacing:-.025em;text-wrap:balance}
+h1,.title{font-size:clamp(1.65rem,5vw,2.3rem);margin:1rem 0 .35rem}
+h2,h3{margin:2rem 0 .6rem;font-size:1.3rem}
+p,ul{margin:.6rem 0 1rem}ul{padding-left:1.3rem}li+li{margin-top:.75rem}
+.meta,footer{font-size:.9rem;color:var(--muted);text-wrap:balance}
+.summary{margin:1.5rem 0;background:var(--panel);border-inline-start:.23rem solid var(--accent);padding:1rem 1.2rem;border-radius:0 .7rem .7rem 0}
+.summary p{margin:.2rem 0}
+@media print{:root{color-scheme:light}body{max-width:none}nav,footer{display:none}article+article{break-before:page}h2,h3{break-after:avoid}}
 </style>
 </head>
-<body>
-<p class="back"><a href="../">← Seed</a></p>
-<h1>개인정보처리방침</h1>
-<p class="meta">최종 수정일: 2026-10-21 · Effective: 2026-10-21</p>
-
-<p>
-  Seed(이하 "본 앱")는 계정 없이 쓰는 앱이며, 최소한의 정보만 다룹니다.
-  본 방침은 본 앱이 어떤 정보를 어디에 저장하고 누구에게 보내는지 설명합니다.
-</p>
-
-<h2>1. 수집하지 않는 정보</h2>
+<body id="top">
+<nav aria-label="언어 선택 / Language"><a class="brand" href="https://hexisteme.github.io/seed/">Seed</a><span><a href="#ko">한국어</a>　<a href="#en" lang="en">English</a></span></nav>
+<main>
+<article id="ko" aria-labelledby="ko-title">
+<h1 id="ko-title">개인정보처리방침</h1>
+<p class="meta">2026년 12월 12일 개정안 · Seed 1.23.1 배포일부터 적용 예정</p>
+<p><a href="2026-10-21.html">Seed 1.23.0 개인정보처리방침 · 2026년 10월 21일</a></p>
+<div class="summary"><p>Seed는 가입 없이 사용할 수 있습니다. 첫 사용 통계 공유는 기본으로 꺼져 있습니다. 공유하지 않아도 모든 기본 기능을 이용할 수 있습니다.</p>
+<p><strong>씨앗밭 → 설정 → 첫 사용 통계 공유하기</strong>에서 선택을 바꿀 수 있습니다. 이 선택은 오류 진단과 광고에는 적용되지 않습니다.</p></div>
+<h2>기기와 iCloud에 저장하는 정보</h2>
+<p>오늘 읽을 씨앗을 고르고 복습을 이어 가도록 열람 기록, 심은 씨앗, 답변, 메모, 써 본 표시, 관심 분야와 이용 기록을 기기에 저장합니다. 앱과 위젯은 같은 기기에서 표시할 씨앗, 심은 시각과 알림 설정 등을 공유합니다. 알림을 허용하면 iOS가 기기에서 예약해 전달합니다. 잠금 화면에 씨앗 제목이 표시될 수 있습니다.</p>
+<p>‘이동 중 감지’를 켜고 권한을 허용하면 기기에서만 움직임을 판별해 읽을거리를 고릅니다. iOS 설정에서 동작 및 피트니스 권한과 알림 권한을 각각 바꿀 수 있습니다. 1.22.0부터 기기의 위치 권한을 요청하지 않습니다. 광고에서 IP 주소로 지역을 추정하는 경우는 아래에서 설명합니다.</p>
+<p>iCloud를 사용할 수 있으면 누적 열람 수, 마지막 활동 시각, 연속 이용 일수와 마지막 기념 단계를 같은 Apple 계정의 기기 간에 동기화합니다. 개발자는 이 개인 저장소의 값을 조회할 수 없습니다.</p>
+<h2>선택 사항인 첫 사용 통계</h2>
+<p>처음 시작할 때 동의한 경우, 첫날 어디까지 진행했는지와 복습으로 돌아오는 비율을 파악해 앱을 개선합니다. 처음 시작하기, 본문 열기, 심기, 처음 심은 씨앗 다시 열기의 네 단계가 각각 처음 발생할 때 Sentry에 한 번씩 전송을 시도합니다.</p>
 <ul>
-  <li>이름, 이메일, 전화번호 등 계정 정보 — <strong>수집하지 않습니다</strong> (계정 가입 없음)</li>
-  <li>자체 서버 — <strong>운영하지 않습니다</strong>. 기기 밖으로 나가는 정보는 2장의 iCloud 동기화와 3장의 제3자 서비스뿐입니다.</li>
-  <li>연락처, 사진, 캘린더, 마이크, 카메라, 위치 — <strong>접근하지 않습니다</strong> (위치는 1.21 이하 버전만, 아래 2장)</li>
-  <li>결제 수단 — Seed Plus 구독 결제는 Apple이 처리하며, 본 앱은 카드 번호 등 결제 정보를 받지 않습니다.</li>
+<li>시작한 주와 단계별 기준 충족 여부를 보냅니다. 첫날 읽고 심었는지, 심은 곳이 앱인지 위젯인지, 같은 씨앗을 다시 연 때가 심은 날로부터 3~5일인지 그 이후인지가 포함됩니다.</li>
+<li>이 통계에 씨앗 ID, 제목과 본문, 선택한 답, 메모를 넣지 않습니다. 전송 과정에서 이벤트별 식별자, 시각, 앱과 SDK 버전 등 기술 정보가 함께 처리됩니다. 성능 측정 중에는 같은 동작을 진단 정보와 연결하는 식별자와 동작 이름이 붙을 수 있습니다.</li>
+<li>처음에 거절한 경우 나중에 켜도 이전 기록을 소급해 보내지 않습니다. 끄면 새 통계 전송을 중단합니다. 이미 전송된 자료는 삭제되지 않으며 전송 대기 중인 자료는 재시도될 수 있습니다.</li>
 </ul>
-
-<h2>2. 본 앱이 이용하는 정보</h2>
-
-<table>
-  <thead>
-    <tr><th>정보</th><th>목적</th><th>저장·전송</th></tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>모션/활동 상태 (CoreMotion)</td>
-      <td>이동 중 / 대기 중 / 여유 시간 맥락 감지</td>
-      <td>기기 내 처리 · 외부 전송 없음</td>
-    </tr>
-    <tr>
-      <td>위치 (CoreLocation) — 1.21 이하 버전만</td>
-      <td>1.21 이하: 맥락 추천 보조 (장소 카테고리 단위, 사용 중에만). 1.22.0부터는 위치 정보를 이용하지 않습니다.</td>
-      <td>기기 내 처리 · 외부 전송 없음</td>
-    </tr>
-    <tr>
-      <td>열람 기록 · 심은 씨앗 · '써봤어요' 기록 · 관심 도메인 · 알림 시간</td>
-      <td>오늘의 씨앗 고르기, 다시 피는 씨앗 알림, 씨앗밭·이번 주 돌아보기 표시</td>
-      <td>기기 내 저장 · 외부 전송 없음</td>
-    </tr>
-    <tr>
-      <td>이용 요약 숫자 (누적 열람 수, 마지막 이용 시각, 연속 이용 일수, 마지막 기념 단계)</td>
-      <td>같은 Apple ID로 로그인한 기기끼리 이어 쓰기</td>
-      <td>사용자 본인의 iCloud 계정(키-값 저장소)에 저장 · 개발자는 볼 수 없음</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>
-  모션 센서(1.21 이하 버전은 위치 포함)는 iOS 시스템의 권한 프롬프트를 통해 사용자의 명시적 허용이 있을 때만 이용합니다.
-  1.22.0부터 모션 권한은 설정의 '이동 중 감지'를 켤 때만 요청합니다.
-  설정 앱에서 언제든 권한을 철회할 수 있으며, 권한이 없더라도 본 앱의 기본 기능은 동작합니다.
-</p>
-
-<h2>3. 제3자 서비스</h2>
-
-<h3>3.1 Google AdMob (광고)</h3>
-<p>
-  Seed Plus를 구독하지 않은 사용자에게는 배너 광고와, 사용자가 직접 고르는 보상형 광고(씨앗 5장 추가)가 표시됩니다.
-  광고 제공을 위해 Google AdMob SDK가 포함되며, AdMob은 광고 표시·성과 측정·부정 방지를 위해
-  기기 정보(기기 모델, OS, 앱 정보), 광고 노출·탭 정보, IP 주소(대략적 지역 추정)를 처리할 수 있습니다.
-  본 앱은 앱 추적 투명성(ATT) 권한을 요청하지 않으므로 광고 식별자(IDFA)는 AdMob에 제공되지 않습니다.
-  대신 AdMob은 광고 빈도 제한·성과 측정·부정 방지를 위해 이 앱 안에서만 쓰이는 식별자(앱 단위 기기 식별자 등)를 쓸 수 있습니다.
-</p>
-<p>Google AdMob 개인정보처리: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">https://policies.google.com/technologies/ads</a></p>
-
-<h3>3.2 Sentry (오류 보고)</h3>
-<p>
-  앱이 비정상 종료되거나 오류가 나면, 원인을 고치기 위해 오류 보고를 Sentry로 보냅니다.
-  보고에는 오류 내용과 발생 위치, 기기 모델, OS 버전, 앱 버전, 직전 앱 동작 기록이 들어가며,
-  앱 실행 성능 표본(약 10%)도 함께 보냅니다. 또 Sentry SDK는 앱 사용 세션(시작·종료, 비정상 종료 여부)을 자동으로 보내며,
-  여기에는 설치할 때 임의로 만든 식별자가 붙습니다. 이름·이메일 등 사용자를 알아볼 수 있는 정보는 넣지 않고, 광고나 추적에 쓰지 않습니다.
-</p>
-<p>Sentry 개인정보처리: <a href="https://sentry.io/privacy/" target="_blank" rel="noopener">https://sentry.io/privacy/</a></p>
-
-<h3>3.3 GitHub Pages (씨앗 콘텐츠 갱신)</h3>
-<p>
-  새 씨앗 목록을 hexisteme.github.io에서 내려받습니다. 이 요청에는 사용자 정보가 들어가지 않으며,
-  일반 웹 요청처럼 GitHub이 IP 주소를 처리할 수 있습니다.
-</p>
-
-<h2>4. 데이터 보관 및 삭제</h2>
-<p>
-  기기에 저장된 정보(2장 표의 셋째 줄)는 앱을 삭제하면 함께 삭제됩니다.
-  iCloud에 저장된 이용 요약 숫자는 앱을 삭제해도 남으며, 앱의 설정 → 초기화를 누르면 기기와 iCloud 양쪽에서 지워집니다.
-  Sentry 오류 보고는 Sentry의 보존 기간(최대 90일)이 지나면 자동 삭제됩니다.
-  사용자를 식별하는 정보를 받지 않으므로 개별 보고를 찾아 지우기는 어렵지만, 요청은 아래 문의처로 받습니다.
-</p>
-
-<h2>5. 아동 개인정보</h2>
-<p>
-  본 앱은 만 13세 미만 아동의 개인정보를 고의로 수집하지 않습니다. 앱 이용 중 아동의
-  개인정보가 수집된 정황이 확인되면 즉시 삭제합니다.
-</p>
-
-<h2>6. 정책 변경</h2>
-<p>
-  본 방침은 법령 또는 서비스 변경에 따라 개정될 수 있으며, 변경 시 본 페이지에 공지합니다.
-  중대한 변경 사항이 있을 경우 앱 실행 시 별도 고지합니다.
-</p>
-
-<h2>7. 문의</h2>
-<p>
-  개인정보 처리에 관한 문의는 아래로 연락해 주세요.<br>
-  이메일 / Email: <a href="mailto:hexisteme@gmail.com">hexisteme@gmail.com</a>
-</p>
-
-<h2 lang="en">Summary in English</h2>
-<ul lang="en">
-  <li>No account, no developer-run server. Contacts, photos, calendar, microphone, camera and location are not accessed (location was used on-device only in version 1.21 and earlier).</li>
-  <li>Motion activity is read only after you turn on "이동 중 감지" (commute detection) in Settings, and it is processed on the device.</li>
-  <li>Reading history, planted seeds, "tried it" records, domain preferences and the reminder time stay on the device and are deleted with the app.</li>
-  <li>A few summary counts (seeds viewed, last active time, day streak, last milestone) sync through your own iCloud key-value storage; the developer cannot see them. Settings → Reset deletes them on the device and in iCloud.</li>
-  <li>Google AdMob shows ads to users without Seed Plus and may process device information, ad interactions and IP address (approximate region). The app does not request App Tracking Transparency permission, so the advertising identifier (IDFA) is not shared; AdMob may instead use an identifier scoped to this app for frequency capping, measurement and fraud prevention.</li>
-  <li>Crash and error reports (error details, device model, OS and app version, recent app events), a ~10% sample of performance data and app session events (start, end, whether the app crashed) go to Sentry with a random identifier created at install, without names or contact details, and are not used for ads or tracking. Sentry keeps them for up to 90 days.</li>
-  <li>New seed content is downloaded from GitHub Pages; the request carries no user information.</li>
-  <li>Seed Plus payments are processed by Apple. Contact: <a href="mailto:hexisteme@gmail.com">hexisteme@gmail.com</a></li>
+<h2>앱을 운영할 때 이용하는 외부 서비스</h2>
+<p><strong>오류와 성능 진단 · Sentry</strong>　오류를 고치고 앱의 안정성을 살피기 위해 충돌과 오류 내용, 기기 종류, 운영체제와 앱 버전, 최근 앱 동작, 세션 정보와 설치별 식별자를 처리할 수 있습니다. 성능 추적은 약 10% 표본으로 설정합니다. 이 진단은 첫 사용 통계 공유를 꺼도 작동합니다. <a href="https://sentry.io/privacy/">Sentry 개인정보 안내</a></p>
+<p><strong>광고 · Google AdMob</strong>　Seed는 맞춤 광고를 요청하지 않으며 iOS 광고 추적 권한을 요청하지 않습니다. 광고를 제공하는 경우, 온보딩을 마치고 무료 이용 상태를 확인한 뒤 Google의 동의 도구를 실행합니다. 지역에 따라 필요한 선택 화면을 표시하고, 광고 요청이 허용된 경우에만 배너나 사용자가 선택한 보상형 광고를 불러옵니다. 필요한 경우 ‘씨앗밭 → 설정 → 광고 개인정보 설정’에서 선택을 변경할 수 있습니다. 동의 상태를 확인할 수 없어도 Seed의 다른 기능은 계속 쓸 수 있습니다.</p>
+<p>Google의 유럽 동의 화면에는 개인 맞춤 광고와 광고 파트너 목록이 나올 수 있습니다. 이 화면에서 ‘동의’를 선택해도 Seed 1.23.1은 비개인 맞춤 광고만 요청합니다.</p>
+<p>Google은 동의 절차, 광고 제공·측정과 부정 이용 방지를 위해 IP 주소와 대략적인 지역, 기기 식별자, 광고 노출·시청·탭, 앱 상호작용과 진단 정보를 처리할 수 있습니다. Seed는 광고 개인 맞춤화와 Google의 게시자 퍼스트 파티 ID를 끄고, 광고 요청에 Google의 제한적 데이터 처리 신호를 적용합니다. <a href="https://policies.google.com/technologies/ads?hl=ko">Google의 광고 관련 정보 처리</a></p>
+<p><strong>콘텐츠와 공유 · GitHub Pages</strong>　새 씨앗을 받을 때와 웹 링크를 열 때 GitHub Pages가 접속 IP 주소를 기록할 수 있습니다. 공유를 선택하면 지정한 앱과 받는 사람에게 선택한 내용이 전달됩니다. 카드 링크에는 카드 ID가, 초대 링크에는 기기의 공급업체 식별자 또는 임의 값으로 만든 여섯 자리 초대 코드가 들어갑니다. 링크를 열거나 미리 볼 때 호스팅 서비스에도 해당 값이 전달될 수 있습니다. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages 안내</a></p>
+<p><strong>결제 · Apple</strong>　구독을 이용할 때 Apple이 결제를 처리하고 앱은 이용 권한을 확인합니다. Seed는 카드 번호를 받지 않습니다. <a href="https://www.apple.com/kr/legal/privacy/">Apple 개인정보 안내</a></p>
+<h2>보관과 삭제, 이용자의 선택</h2>
+<p>‘씨앗밭 → 설정 → 성장 기록 초기화’는 읽기와 복습 기록, 써 본 표시, 관심 분야와 iCloud의 요약 값 등을 지웁니다. 심은 씨앗과 내 한 줄, 기기 내 이벤트 기록, 통계 동의 설정은 남습니다. 기기 내 앱 데이터를 지우려면 앱을 삭제하세요. 앱 정리하기는 데이터를 남깁니다. iCloud, 다른 기기, 백업과 이미 외부 서비스에 전송된 정보는 별도로 관리됩니다.</p>
+<p>진단과 동의한 통계는 이벤트 발생 시 HTTPS로 미국 리전의 Functional Software, Inc. d/b/a Sentry에 전송됩니다. 오프라인에서는 대기 후 재전송될 수 있습니다. 현재 플랜에서 새로 수집한 오류·충돌, 첫 사용 통계, 성능 트랜잭션과 스팬의 보관 기간은 수집한 날부터 <strong>30일</strong>입니다. 이 기간은 개별 이벤트에 적용됩니다. 세션별 이용·충돌률 집계와 백업에는 다른 보관 기준이 적용될 수 있습니다. 개인정보 문의는 <a href="mailto:compliance@sentry.io">Sentry 개인정보 담당자</a> 또는 아래 Seed 연락처로 보내 주세요. <a href="https://docs.sentry.io/security-legal-pii/security/data-retention-periods/">Sentry의 데이터별 보관 기간</a></p>
+<p>그 밖의 외부 서비스도 연결 과정에서 IP 주소를 처리할 수 있으며, 해당 제공자의 보관·삭제 기준을 따릅니다.</p>
+<h2>문의와 권리 행사</h2>
+<p>열람, 정정, 삭제, 처리 정지 및 동의 철회 요청은 Seed 운영자 hexisteme의 <a href="mailto:hexisteme@gmail.com">hexisteme@gmail.com</a>으로 보내 주세요. 문의에 사용한 주소와 내용은 회신과 요청 처리에 사용합니다. 계정이 없어 개별 기록을 찾기 어려울 수 있습니다. 민감한 메모나 결제 정보는 보내지 마세요.</p>
+<p>아동의 개인정보를 의도적으로 수집하지 않습니다. 아동의 정보가 전송됐다고 생각하시면 보호자께서 위 연락처로 알려 주세요. 방침이 바뀌면 변경 내용과 적용일을 이 페이지에 안내합니다.</p>
+</article>
+<article id="en" lang="en" aria-labelledby="en-title">
+<h2 id="en-title" class="title">Privacy Policy</h2>
+<p class="meta">Draft dated December 12, 2026 · Intended to take effect when Seed 1.23.1 is released</p>
+<p><a href="2026-10-21.html">Privacy policy for Seed 1.23.0 · October 21, 2026</a></p>
+<div class="summary"><p>Seed works without an account. Sharing first-use statistics is off by default. You can use Seed without opting in.</p>
+<p>Change your choice in <strong>Seed Field → Settings → Share first-use statistics</strong>. This choice is separate from diagnostics and advertising.</p></div>
+<h3>On your device and in iCloud</h3>
+<p>Seed keeps your reading history, planted seeds, answers, notes, “tried it” marks, interests and activity records on your device to choose cards and plan reviews. The app and its widget share card data, planting times and reminder settings on the same device. With permission, iOS delivers local reminders. A card title may appear on the Lock Screen.</p>
+<p>If you enable movement detection and allow access, Seed processes motion on your device to suggest what to read. You can change Motion &amp; Fitness and notification permissions separately in iOS Settings. Since version 1.22.0, Seed does not request device location access. Ads may still use an approximate region inferred from your IP address.</p>
+<p>When iCloud is available, your total views, last activity time, streak and last milestone sync between devices using the same Apple Account. The developer cannot read this private key-value store.</p>
+<h3>Optional first-use statistics</h3>
+<p>If you opt in during onboarding, Seed measures how far people get on their first day and when they return for a review. To improve these steps, Seed attempts to send one event to Sentry for each of four milestones — finishing setup, opening a card’s contents, planting a seed and reopening that same seed for review.</p>
+<ul>
+<li>Events include your starting week and whether you met each timing criterion, including reading and planting on day one. We also report where you planted (app or widget) and whether your first review was 3–5 days after planting or later.</li>
+<li>These statistics exclude card IDs, titles, text, answers and notes. Technical fields include an event ID, timestamps, and app and SDK versions. During performance monitoring, an operation name and trace ID may link the event to diagnostic data.</li>
+<li>Turning sharing on later does not send past activity. Turning it off stops new statistics. It does not erase events already sent. Queued events may be retried.</li>
 </ul>
-
-<footer>
-  © 2026 hexisteme. Seed — 지적 영감의 씨앗.
-</footer>
+<h3>Services used by Seed</h3>
+<p><strong>Diagnostics · Sentry</strong> helps us fix errors and monitor reliability. Reports may include crash and error details, device model, operating system, app version, recent actions, session data and an installation identifier. The performance trace sample rate is set to about 10%. Diagnostics operate even when first-use sharing is off. <a href="https://sentry.io/privacy/">Sentry privacy information</a></p>
+<p><strong>Ads · Google AdMob.</strong> Seed requests non-personalized ads and does not ask for iOS tracking permission. When ads are offered, Seed checks that onboarding is complete and that you are on the free tier before contacting Google’s consent service. Where required, you are shown a choice. Seed requests banners or optional rewarded ads only when Google’s consent service allows ad requests. Where available, open Seed Field → Settings → Ad privacy settings to change your choices. If consent cannot be checked, you can still use the rest of Seed.</p>
+<p>Google’s European consent form may list advertising partners and purposes such as personalized advertising. Even if you choose “Consent,” Seed 1.23.1 requests only non-personalized ads.</p>
+<p>For consent, ad delivery, measurement and fraud prevention, Google may process IP addresses, approximate region, device identifiers, ad impressions, views and taps, app interactions and diagnostic information. Seed disables ad personalization and Google’s publisher first-party ID and sends Google’s restricted data processing signal with ad requests. <a href="https://policies.google.com/technologies/ads?hl=en">How Google uses information for ads</a></p>
+<p><strong>Content and sharing · GitHub Pages</strong> may log IP addresses when Seed downloads new cards or someone opens a web link. Sharing sends the selected material to the app and people you choose. Card links contain a card ID. Invite links contain a six-character code derived from the device’s vendor identifier or a random value. The hosting service may receive these values when links are opened or previewed. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">About GitHub Pages</a></p>
+<p><strong>Purchases · Apple</strong> processes subscription payments. Seed verifies access and does not receive your card number. <a href="https://www.apple.com/legal/privacy/">Apple privacy information</a></p>
+<h3>Retention, deletion and control</h3>
+<p>Reset Growth History in Seed Field settings clears reading and review records, “tried it” marks, interests and the iCloud summary values. Planted seeds, notes, local event history and sharing preferences remain. Delete the app to remove local app data. Offloading retains data. Copies in iCloud, on other devices, in backups or already sent to external services are managed separately.</p>
+<p>When a diagnostic or opted-in first-use event occurs, Seed transmits it via HTTPS to Functional Software, Inc. d/b/a Sentry in the United States. Offline events may be queued for retry. Under the current plan, newly collected error and crash events, first-use events, and performance transactions and spans are kept for <strong>30 days</strong> from collection. This period applies to individual events. Aggregate session and crash-rate statistics and backups may have different retention periods. Contact <a href="mailto:compliance@sentry.io">Sentry’s privacy team</a> or Seed below with privacy questions. <a href="https://docs.sentry.io/security-legal-pii/security/data-retention-periods/">Retention by data type at Sentry</a></p>
+<p>Other service providers may also process IP addresses when you connect and apply their own retention and deletion policies.</p>
+<h3>Contact and privacy rights</h3>
+<p>To request access, correction, deletion, restriction of processing or withdrawal of consent, contact hexisteme, the operator of Seed, at <a href="mailto:hexisteme@gmail.com">hexisteme@gmail.com</a>. We use your email address and message to handle your request and reply. Without an account, identifying a particular record may be difficult. Please leave out sensitive notes and payment details.</p>
+<p>We do not knowingly collect personal information from children. Parents or guardians who suspect a child’s information was sent can contact us above. We will describe changes and effective dates on this page.</p>
+</article>
+</main>
+<footer><span>© 2026 hexisteme</span><a href="#top">맨 위로 / Back to top ↑</a></footer>
 </body>
 </html>
